@@ -28,6 +28,7 @@ import {
   MagnifyingGlassIcon,
 } from "@heroicons/react/24/outline";
 import {
+  Button,
   Input,
   Island,
   IslandEmpty,
@@ -459,15 +460,17 @@ export function DomainsSection() {
           ) : (
             <>
               <div className="space-y-2">
-                <PillButton
-                  block
-                  leading={<PlusIcon className="h-4 w-4" />}
-                  size="lg"
-                  variant="filled"
-                  onClick={hook.handle_open_add_domain}
-                >
-                  {t("settings.add_domain_you_own")}
-                </PillButton>
+                <div className="flex flex-wrap items-center gap-2">
+                  <Button
+                    className="shrink-0 whitespace-nowrap"
+                    size="md"
+                    variant="depth"
+                    onClick={hook.handle_open_add_domain}
+                  >
+                    <PlusIcon className="w-4 h-4" />
+                    {t("settings.add_domain_you_own")}
+                  </Button>
+                </div>
                 {hook.domains.length + purchased_orders.length >= 5 && (
                   <div className="relative">
                     <MagnifyingGlassIcon className="absolute start-3 top-1/2 -translate-y-1/2 w-4 h-4 text-txt-muted" />
@@ -532,15 +535,17 @@ export function DomainsSection() {
               ) : undefined
             }
           >
-            <PillButton
-              block
-              leading={<ShoppingBagIcon className="h-4 w-4" />}
-              size="lg"
-              variant="filled"
-              onClick={() => open_purchase_flow()}
-            >
-              {t("settings.buy_new_domain")}
-            </PillButton>
+            <div className="flex flex-wrap items-center gap-2">
+              <Button
+                className="shrink-0 whitespace-nowrap"
+                size="md"
+                variant="depth"
+                onClick={() => open_purchase_flow()}
+              >
+                <ShoppingBagIcon className="w-4 h-4" />
+                {t("settings.buy_new_domain")}
+              </Button>
+            </div>
             {purchased_loading && purchased_orders.length === 0 ? (
               <div className="flex justify-center py-6">
                 <Spinner className="text-txt-muted" size="sm" />
