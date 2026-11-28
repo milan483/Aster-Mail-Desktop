@@ -6034,7 +6034,7 @@ export const zh_CN = {
     tls_information: "TLS 信息",
     run_health_check: "运行健康检查",
     connection_failed:
-      "我们无法建立连接，再检查一下您的设置，然后再试一次，通常可以解决。",
+      "无法连接。请检查您的账户设置，然后重试。",
     removed_forwarding_rule: '已移除转发规则"{{ name }}"',
     removed_forwarding_rules_count: "已移除{{ count }}条转发规则",
     customize_toolbar: "自定义工具栏",

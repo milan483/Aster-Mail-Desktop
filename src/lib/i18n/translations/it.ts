@@ -8092,7 +8092,7 @@ export const it = {
     tls_information: "Informazioni TLS",
     run_health_check: "Esegui controllo di salute",
     connection_failed:
-      "Non siamo riusciti a connetterci. Un altro sguardo alle sue impostazioni, poi un altro tentativo, di solito risolve la cosa.",
+      "Impossibile connettersi. Controlli le impostazioni dell'account, poi riprovi.",
     removed_forwarding_rule: 'Regola di inoltro "{{ name }}" rimossa',
     removed_forwarding_rules_count: "{{ count }} regole di inoltro rimosse",
     removed_forwarding_rules_count_one: "{{ count }} regola di inoltro rimossa",

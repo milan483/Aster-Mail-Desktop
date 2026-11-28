@@ -6793,7 +6793,7 @@ export const fr = {
     tls_information: "Informations TLS",
     run_health_check: "Lancer un diagnostic",
     connection_failed:
-      "Nous n'avons pas pu nous connecter. Un autre coup d'œil à vos paramètres, puis un autre essai, suffit en général.",
+      "Connexion impossible. Vérifiez les paramètres de votre compte, puis réessayez.",
     removed_forwarding_rule: 'Règle de transfert "{{ name }}" supprimée',
     removed_forwarding_rules_count:
       "{{ count }} règles de transfert supprimées",

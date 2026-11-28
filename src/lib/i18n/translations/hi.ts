@@ -8311,7 +8311,7 @@ export const hi = {
     tls_information: "TLS जानकारी",
     run_health_check: "स्वास्थ्य जांच चलाएं",
     connection_failed:
-      "हम कनेक्ट नहीं कर सके। अपनी सेटिंग एक बार और देखकर फिर से कोशिश करने से आमतौर पर काम बन जाता है।",
+      "कनेक्ट नहीं हो पा रहा है। अपने खाते की सेटिंग जांचें, फिर दोबारा कोशिश करें।",
     removed_forwarding_rule: 'फ़ॉरवर्डिंग नियम "{{ name }}" हटा दिया गया',
     removed_forwarding_rules_count: "{{ count }} फ़ॉरवर्डिंग नियम हटा दिए गए",
     removed_forwarding_rules_count_one:

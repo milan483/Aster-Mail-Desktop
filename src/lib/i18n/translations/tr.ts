@@ -6633,7 +6633,7 @@ export const tr = {
     tls_information: "TLS Bilgisi",
     run_health_check: "Sağlık Kontrolü Yap",
     connection_failed:
-      "Bağlanamadık. Ayarlarınıza bir kez daha bakmak, ardından tekrar denemek çoğunlukla bunu çözer.",
+      "Bağlanılamıyor. Hesap ayarlarınızı kontrol edip tekrar deneyin.",
     removed_forwarding_rule: '"{{ name }}" yönlendirme kuralı kaldırıldı',
     removed_forwarding_rules_count: "{{ count }} yönlendirme kuralı kaldırıldı",
     removed_forwarding_rules_count_one:

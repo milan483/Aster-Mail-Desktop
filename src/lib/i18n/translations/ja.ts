@@ -6602,7 +6602,7 @@ export const ja = {
     tls_information: "TLS情報",
     run_health_check: "ヘルスチェックを実行",
     connection_failed:
-      "接続できませんでした。設定をもう一度確認してから試すと、解決することが多いです。",
+      "接続できません。アカウント設定を確認してから、もう一度お試しください。",
     removed_forwarding_rule: "転送ルール「{{ name }}」を削除しました",
     removed_forwarding_rules_count: "{{ count }}件の転送ルールを削除しました",
     customize_toolbar: "ツールバーをカスタマイズ",

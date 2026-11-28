@@ -6577,7 +6577,7 @@ export const de = {
     tls_information: "TLS-Informationen",
     run_health_check: "Integritätsprüfung durchführen",
     connection_failed:
-      "Die Verbindung ließ sich nicht herstellen. Ein erneuter Blick auf Ihre Einstellungen, dann ein weiterer Versuch, klärt das meist.",
+      "Keine Verbindung möglich. Prüfen Sie Ihre Kontoeinstellungen und versuchen Sie es dann erneut.",
     removed_forwarding_rule: 'Weiterleitungsregel "{{ name }}" entfernt',
     removed_forwarding_rules_count: "{{ count }} Weiterleitungsregeln entfernt",
     removed_forwarding_rules_count_one:

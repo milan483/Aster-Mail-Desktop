@@ -6877,7 +6877,7 @@ export const pl = {
     tls_information: "Informacje TLS",
     run_health_check: "Uruchom diagnostykę",
     connection_failed:
-      "Nie udało się połączyć. Ponowne spojrzenie na ustawienia, a potem kolejna próba, zwykle to załatwia.",
+      "Nie można połączyć. Sprawdź ustawienia konta, a potem spróbuj ponownie.",
     removed_forwarding_rule: 'Usunięto regułę przekierowania "{{ name }}"',
     removed_forwarding_rules_count: "Usunięto {{ count }} reguł przekierowania",
     removed_forwarding_rules_count_one:

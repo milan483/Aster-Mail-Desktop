@@ -6572,7 +6572,7 @@ export const nl = {
     tls_information: "TLS-informatie",
     run_health_check: "Statuscontrole uitvoeren",
     connection_failed:
-      "We konden geen verbinding maken. Een nieuwe blik op je instellingen, dan een nieuwe poging, lost dit meestal op.",
+      "Kan geen verbinding maken. Controleer je accountinstellingen en probeer het dan opnieuw.",
     removed_forwarding_rule: 'Doorstuurregel "{{ name }}" verwijderd',
     removed_forwarding_rules_count: "{{ count }} doorstuurregels verwijderd",
     removed_forwarding_rules_count_one: "{{ count }} doorstuurregel verwijderd",

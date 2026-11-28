@@ -6610,7 +6610,7 @@ export const ko = {
     tls_information: "TLS 정보",
     run_health_check: "상태 확인 실행",
     connection_failed:
-      "연결할 수 없었습니다. 설정을 한 번 더 살펴보고 다시 시도하면 보통 해결됩니다.",
+      "연결할 수 없습니다. 계정 설정을 확인한 후 다시 시도하세요.",
     removed_forwarding_rule: '"{{ name }}" 전달 규칙이 제거되었습니다',
     removed_forwarding_rules_count:
       "{{ count }}개의 전달 규칙이 제거되었습니다",

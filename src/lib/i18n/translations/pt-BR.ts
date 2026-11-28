@@ -6658,7 +6658,7 @@ export const pt_br = {
     tls_information: "Informações TLS",
     run_health_check: "Executar verificação de saúde",
     connection_failed:
-      "Não foi possível conectar. Outra conferida nas suas configurações, e mais uma tentativa, costuma resolver.",
+      "Não foi possível conectar. Verifique as configurações da sua conta e tente novamente.",
     removed_forwarding_rule: 'Regra de encaminhamento "{{ name }}" removida',
     removed_forwarding_rules_count:
       "{{ count }} regras de encaminhamento removidas",

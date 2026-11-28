@@ -6783,7 +6783,7 @@ export const pt = {
     tls_information: "Informações TLS",
     run_health_check: "Executar verificação de saúde",
     connection_failed:
-      "Não foi possível ligar. Normalmente, basta verificar as definições e tentar novamente.",
+      "Não é possível ligar. Verifique as definições da sua conta e tente novamente.",
     removed_forwarding_rule: 'Regra de encaminhamento "{{ name }}" removida',
     removed_forwarding_rules_count:
       "{{ count }} regras de encaminhamento removidas",

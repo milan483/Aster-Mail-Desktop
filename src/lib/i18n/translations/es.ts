@@ -6737,7 +6737,7 @@ export const es = {
     tls_information: "Información TLS",
     run_health_check: "Ejecutar comprobación de estado",
     connection_failed:
-      "No pudimos contactar con el servidor. Revisar tu conexión y volver a intentarlo suele resolverlo.",
+      "No se puede conectar. Comprueba la configuración de tu cuenta y vuelve a intentarlo.",
     removed_forwarding_rule: 'Regla de reenvío "{{ name }}" eliminada',
     removed_forwarding_rules_count: "{{ count }} reglas de reenvío eliminadas",
     removed_forwarding_rules_count_one:

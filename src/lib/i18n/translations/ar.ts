@@ -6724,7 +6724,7 @@ export const ar = {
     tls_information: "معلومات TLS",
     run_health_check: "تشغيل فحص الصحة",
     connection_failed:
-      "تعذّر الاتصال. نظرة أخرى على إعداداتك ثم محاولة أخرى غالبًا ما يحل الأمر.",
+      "يتعذّر الاتصال. تحقّق من إعدادات حسابك، ثم حاول مرة أخرى.",
     removed_forwarding_rule: 'تمت إزالة قاعدة التحويل "{{ name }}"',
     removed_forwarding_rules_count: "تمت إزالة {{ count }} قاعدة تحويل",
     removed_forwarding_rules_count_one: "تمت إزالة {{ count }} قاعدة تحويل",

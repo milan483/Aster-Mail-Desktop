@@ -8231,7 +8231,7 @@ export const en: Translations = {
     tls_information: "TLS Information",
     run_health_check: "Run Health Check",
     connection_failed:
-      "We could not connect. Another look at your settings, then another attempt, usually does it.",
+      "Can't connect. Check your account settings, then try again.",
     removed_forwarding_rule: 'Removed forwarding rule "{{ name }}"',
     removed_forwarding_rules_count: "Removed {{ count }} forwarding rules",
     removed_forwarding_rules_count_one: "Removed {{ count }} forwarding rule",

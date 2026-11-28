@@ -6841,7 +6841,7 @@ export const ru = {
     tls_information: "Информация о TLS",
     run_health_check: "Запустить проверку состояния",
     connection_failed:
-      "Соединиться не удалось. Ещё один взгляд на настройки и повторная попытка обычно решает вопрос.",
+      "Не удаётся подключиться. Проверьте настройки учётной записи и повторите попытку.",
     removed_forwarding_rule: 'Удалено правило переадресации "{{ name }}"',
     removed_forwarding_rules_count: "Удалено {{ count }} правил переадресации",
     removed_forwarding_rules_count_one:
