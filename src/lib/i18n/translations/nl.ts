@@ -11548,7 +11548,7 @@ export const nl = {
     internal_error:
       "De server liep aan onze kant tegen een probleem aan. Een nieuwe poging binnenkort werkt meestal. We zijn aan het onderzoeken.",
     connection_failed:
-      "We konden de server niet bereiken. Je verbinding controleren en het opnieuw proberen lost dit meestal op.",
+      "Kan geen verbinding maken met de server. Controleer je internetverbinding en probeer het dan opnieuw.",
     request_timeout:
       "Het verzoek deed er te lang over om af te ronden. Je verbinding controleren en het opnieuw proberen lost dit meestal op.",
     unexpected_error: "Er ging iets niet zoals verwacht. Probeer het opnieuw.",

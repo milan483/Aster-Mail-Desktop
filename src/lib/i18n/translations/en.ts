@@ -11254,7 +11254,7 @@ export const en: Translations = {
     internal_error:
       "The server hit a snag on our side. Another attempt shortly usually does it. We are looking into it.",
     connection_failed:
-      "We could not reach the server. Checking your connection and trying again usually does it.",
+      "Can't connect to the server. Check your internet connection, then try again.",
     request_timeout:
       "The request took too long to finish. Checking your connection and trying again usually does it.",
     unexpected_error: "Something did not work as expected. Try again.",

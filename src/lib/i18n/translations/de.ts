@@ -11729,7 +11729,7 @@ export const de = {
     conflict:
       "Etwas anderes hat das zuerst geändert. Ein Aktualisieren zeigt die neueste Version.",
     connection_failed:
-      "Wir konnten den Server nicht erreichen. Eine Verbindungsprüfung und ein erneuter Versuch lösen das Problem in der Regel.",
+      "Keine Verbindung zum Server möglich. Prüfen Sie Ihre Internetverbindung und versuchen Sie es dann erneut.",
     daily_limit_reached:
       "Sie haben Ihr tägliches Sendelimit erreicht. Ein Versuch in {{time}} funktioniert. Ihr Entwurf ist gespeichert.",
     that_provider: "diesem Anbieter",

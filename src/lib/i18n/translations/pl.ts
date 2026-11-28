@@ -11785,7 +11785,7 @@ export const pl = {
     internal_error:
       "Serwer napotkał problem po naszej stronie. Spróbuj ponownie za chwilę. Pracujemy nad tym.",
     connection_failed:
-      "Nie udało się połączyć z serwerem. Sprawdź połączenie i spróbuj ponownie.",
+      "Nie można połączyć się z serwerem. Sprawdź połączenie z internetem, a potem spróbuj ponownie.",
     request_timeout:
       "Żądanie trwało zbyt długo. Sprawdź połączenie i spróbuj ponownie.",
     unexpected_error:

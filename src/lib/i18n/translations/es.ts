@@ -11601,7 +11601,7 @@ export const es = {
     conflict:
       "Otra persona u otro proceso cambió esto antes. Actualiza para ver la versión más reciente.",
     connection_failed:
-      "No pudimos conectar con el servidor. Comprueba tu conexión e inténtalo de nuevo.",
+      "No se puede conectar con el servidor. Comprueba tu conexión a internet y vuelve a intentarlo.",
     daily_limit_reached:
       "Has alcanzado tu límite diario de envíos. Otro intento en {{time}} funcionará. Tu borrador está guardado.",
     that_provider: "ese proveedor",

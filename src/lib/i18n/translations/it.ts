@@ -11649,7 +11649,7 @@ export const it = {
     conflict:
       "Qualcuno o qualcos'altro ha apportato modifiche prima. Un aggiornamento mostrerà la versione più recente.",
     connection_failed:
-      "Non siamo riusciti a raggiungere il server. Controllare la connessione e riprovare di solito risolve.",
+      "Impossibile connettersi al server. Controlli la connessione a Internet, poi riprovi.",
     daily_limit_reached:
       "Ha raggiunto il suo limite di invio giornaliero. Un altro tentativo tra {{time}} funzionerà. La sua bozza è salvata.",
     that_provider: "quel provider",

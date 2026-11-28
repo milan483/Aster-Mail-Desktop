@@ -11643,7 +11643,7 @@ export const pt_br = {
     conflict:
       "Algo ou alguém alterou isso primeiro. Uma atualização vai mostrar a versão mais recente.",
     connection_failed:
-      "Não foi possível alcançar o servidor. Verificar sua conexão e tentar novamente geralmente resolve.",
+      "Não foi possível conectar ao servidor. Verifique sua conexão com a internet e tente novamente.",
     daily_limit_reached:
       "Você atingiu seu limite diário de envio. Outra tentativa em {{time}} vai funcionar. Seu rascunho está salvo.",
     that_provider: "esse provedor",

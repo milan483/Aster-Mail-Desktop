@@ -11230,7 +11230,7 @@ export const ko = {
     alias_not_available:
       "이 별칭은 이미 사용 중입니다. 다른 별칭을 사용해 보세요.",
     connection_failed:
-      "서버에 연결할 수 없습니다. 연결을 확인하고 다시 시도해 보세요.",
+      "서버에 연결할 수 없습니다. 인터넷 연결을 확인한 후 다시 시도하세요.",
     failed_to_snooze_emails: "다시 시도하세요.",
     file_too_large:
       "이 파일의 크기는 {{size}} MB로 {{limit}} MB 제한을 초과합니다. 더 작은 파일을 사용해 보세요.",

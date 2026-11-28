@@ -11731,7 +11731,7 @@ export const fr = {
     conflict:
       "Quelqu'un ou quelque chose a modifié cet élément avant vous. Actualisez pour voir la version la plus récente.",
     connection_failed:
-      "Impossible de joindre le serveur. Vérifiez votre connexion et réessayez.",
+      "Impossible de se connecter au serveur. Vérifiez votre connexion Internet, puis réessayez.",
     daily_limit_reached:
       "Vous avez atteint votre limite d'envoi quotidienne. Une nouvelle tentative dans {{time}} devrait fonctionner. Votre brouillon est enregistré.",
     that_provider: "ce fournisseur",

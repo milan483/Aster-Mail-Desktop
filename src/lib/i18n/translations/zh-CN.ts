@@ -10309,7 +10309,7 @@ export const zh_CN = {
     internal_error:
       "服务器在我们这一侧遇到了一些问题。稍后再试一次通常可以。我们正在跟进。",
     connection_failed:
-      "我们无法连接到服务器。检查一下网络再试一次通常可以解决。",
+      "无法连接到服务器。请检查您的网络连接，然后重试。",
     request_timeout: "该请求耗时太长未能完成。检查一下网络再试一次通常可以。",
     unexpected_error: "出现了意外问题。请重试。",
     encryption_keys_not_loaded:

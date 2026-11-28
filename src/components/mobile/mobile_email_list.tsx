@@ -37,6 +37,7 @@ import {
   StarIcon,
   ArchiveBoxArrowDownIcon,
   ShieldExclamationIcon,
+  SignalSlashIcon,
   TrashIcon,
   ClockIcon,
   FolderIcon,
@@ -590,7 +591,7 @@ export const MobileEmailList = memo(function MobileEmailList({
   if (empty_state_visible && has_load_error) {
     return (
       <div className="relative flex flex-1 flex-col items-center justify-center gap-3 px-8">
-        <ShieldExclamationIcon
+        <SignalSlashIcon
           className="h-12 w-12 text-[var(--text-muted)]"
           strokeWidth={1}
         />

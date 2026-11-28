@@ -11433,7 +11433,7 @@ export const tr = {
     internal_error:
       "Sunucu bizim tarafımızda bir sorunla karşılaştı. Kısa süre sonra tekrar denemek genellikle yeterli olur. İnceliyoruz.",
     connection_failed:
-      "Sunucuya ulaşamadık. Bağlantınızı kontrol edip tekrar deneyin.",
+      "Sunucuya bağlanılamıyor. İnternet bağlantınızı kontrol edip tekrar deneyin.",
     request_timeout:
       "İstek tamamlanmak için çok uzun sürdü. Bağlantınızı kontrol edip tekrar deneyin.",
     unexpected_error: "Bir şey beklendiği gibi çalışmadı. Tekrar deneyin.",

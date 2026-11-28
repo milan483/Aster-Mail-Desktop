@@ -30,6 +30,7 @@ import {
   StarIcon,
   ArchiveBoxArrowDownIcon,
   ShieldExclamationIcon,
+  SignalSlashIcon,
   TrashIcon as TrashIconOutline,
   ClockIcon,
   TagIcon,
@@ -871,7 +872,7 @@ export function EmptyState({
   if (has_load_error) {
     return (
       <div className="relative flex flex-col items-center justify-center h-full px-4">
-        <ShieldExclamationIcon
+        <SignalSlashIcon
           className="w-12 h-12 sm:w-14 sm:h-14 mb-4 text-txt-muted"
           strokeWidth={1}
         />
